@@ -506,6 +506,8 @@ Use the Table of Contents to quickly browse the repository and jump to the secti
 
 - [PatchCraft: Exploring Texture Patch for Efficient AI-generated Image Detection](https://arxiv.org/abs/2311.12397v3) (Nan Zhong et al., arxiv 2023) [:globe_with_meridians:](https://fdmas.github.io/AIGCDetect/) [:octocat:](https://github.com/Ekko-zn/AIGCDetectBenchmark)
 
+- [RAIW Source Classify & 20-Detector Open Benchmark: CPU-only Apache-2.0 synthetic image detector and 10-provider source attribution (0% FPR on screenshots, diagrams, and scans)](https://huggingface.co/wiltodelta/raiw-source-classify) (Victor Kuznetsov, 2026) [:globe_with_meridians:](https://huggingface.co/spaces/wiltodelta/ai-image-detector-leaderboard) [:octocat:](https://github.com/wiltodelta/raiw-source-classify)
+
 <p align="right"><a href="#toc">Back to TOC ↑</a></p>
 
 ## Citing Awesome AI-generated Image Detection
