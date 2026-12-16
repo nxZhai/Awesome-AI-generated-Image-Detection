@@ -123,6 +123,10 @@ Use the Table of Contents to quickly browse the repository and jump to the secti
 
 <h2 id="Benchmark-Survey">Benchmark/Survey</h2>
 
+- [A (Mid)journey Through Reality: Assessing Accuracy, Impostor Bias, and Automation Bias in Human Detection of AI-Generated Images](https://doi.org/10.1155/hbe2/9977058) (Mirko Casu et al., HBET 2025) [:octocat:](https://github.com/mirkocasu/a-mid-journey-through-reality) [:bricks:](https://huggingface.co/datasets/m1rkocasu/a-mid-journey-through-reality)
+
+- [GenAI mirage: The impostor bias and the deepfake detection challenge in the era of artificial illusions](https://doi.org/10.1016/j.fsidi.2024.301795) (Mirko Casu et al., FSIDI 2024)
+
 - [Is Artificial Intelligence Generated Image Detection a Solved Problem?](https://arxiv.org/abs/2505.12335) (Ziqiang Li et al., NeurIPS 2025) [:octocat:](https://github.com/HorizonTEL/AIGIBench) [:bricks:](https://huggingface.co/datasets/HorizonTEL/AIGIBench/tree/main)
 
 - [AI-GenBench: A New Ongoing Benchmark for AI-Generated Image Detection](https://arxiv.org/abs/2504.20865) (Lorenzo Pellegrini et al., IJCNN workshop 2025) [:octocat:](https://github.com/MI-BioLab/AI-GenBench)
@@ -138,6 +142,8 @@ Use the Table of Contents to quickly browse the repository and jump to the secti
 <!--
 + []() (, ) [:globe_with_meridians:]() [:octocat:]() [:bricks:]()
 -->
+
+- [**WILD**: a new in-the-Wild Image Linkage Dataset for synthetic image attribution](https://doi.org/10.1109/IJCNN64981.2025.11227289) (Pietro Bongini et al., IJCNN 2025) [:bricks:](https://www.kaggle.com/datasets/pietrob92/wild-in-the-wild-image-linkage-dataset)
 
 - [**Spot the Fake**: Large Multimodal Model-Based Synthetic Image Detection with Artifact Explanation](https://arxiv.org/abs/2503.14905v1) (Siwei Wen et al., NeurIPS 2025) [:octocat:](https://github.com/opendatalab/FakeVLM) [:bricks:](https://huggingface.co/datasets/lingcco/FakeClue)
 
@@ -261,6 +267,8 @@ Use the Table of Contents to quickly browse the repository and jump to the secti
 <p align="right"><a href="#toc">Back to TOC ↑</a></p>
 
 <h2 id='mm25'>MM 2025</h2>
+
+- [Adversarial Attacks on Deepfake Detectors: A Challenge in the Era of AI-Generated Media (AADD-2025)](https://doi.org/10.1145/3746027.3761983) (Sebastiano Battiato, Mirko Casu et al., MM 2025) [:octocat:](https://github.com/mfs-iplab/aadd-2025)
 
 - [Towards Good Generalizations for Diffusion Generated Image Detection Using Multiple Reconstruction Contrastive Learning](https://dl.acm.org/doi/abs/10.1145/3746027.3754567) (Wanyi Zhuang et al., MM 2025)
 
